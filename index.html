@@ -1,0 +1,22 @@
+window.addEventListener('keydown', function(e){
+  if(e.key === 'ArrowUp') y -= vel;
+  if(e.key === 'ArrowDown') y += vel;
+  if(e.key === 'ArrowLeft') x -= vel;
+  if(e.key === 'ArrowRight') x += vel;
+});// Comandos extras
+if(e.key === 'c') {
+  ctx.fillStyle = ctx.fillStyle === 'blue' ? 'red' : 'blue';
+}
+
+if(e.key === '+') {
+  vel++;
+}
+
+if(e.key === '-') {
+  vel = Math.max(1, vel - 1);
+}
+
+if(e.key === 't') {
+  x = Math.random() * 370;
+  y = Math.random() * 370;
+}
